@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Input Translator Settings</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="panel">
+        <div class="hero">
+          <p class="eyebrow">Chrome Extension Settings</p>
+          <h1>AI 输入翻译</h1>
+          <p class="subcopy">
+            检测输入框内容后显示翻译按钮，调用你自己配置的 OpenAI 兼容接口完成翻译。
+          </p>
+        </div>
+
+        <form id="settings-form" class="form">
+          <label class="field">
+            <span>Base URL</span>
+            <input
+              id="base-url"
+              name="baseUrl"
+              type="url"
+              placeholder="https://api.openai.com/v1"
+              required
+            />
+          </label>
+
+          <label class="field">
+            <span>API Key</span>
+            <input
+              id="api-key"
+              name="apiKey"
+              type="password"
+              placeholder="your-api-key"
+              required
+            />
+          </label>
+
+          <label class="field">
+            <span>Model</span>
+            <input
+              id="model"
+              name="model"
+              type="text"
+              placeholder="gpt-4o-mini"
+              required
+            />
+          </label>
+
+          <label class="field">
+            <span>目标语言</span>
+            <input
+              id="target-language"
+              name="targetLanguage"
+              type="text"
+              placeholder="English"
+              required
+            />
+          </label>
+
+          <div class="actions">
+            <button type="submit" class="primary">保存配置</button>
+            <p id="status" class="status" role="status"></p>
+          </div>
+        </form>
+
+        <section class="tips">
+          <h2>使用方式</h2>
+          <p>1. 在这里填好兼容接口信息并保存。</p>
+          <p>2. 打开任意网页，在输入框中输入内容。</p>
+          <p>3. 输入框右侧会出现“译”按钮，点击后会用 AI 翻译并替换当前内容。</p>
+        </section>
+      </section>
+    </main>
+
+    <script src="options.js"></script>
+  </body>
+</html>

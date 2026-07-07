@@ -1,0 +1,54 @@
+#ai-input-translator-button {
+  position: absolute;
+  z-index: 2147483647;
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #0f766e, #0ea5e9);
+  color: #ffffff;
+  font: 600 12px/1 "Segoe UI", sans-serif;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(15, 118, 110, 0.28);
+  transition: transform 0.15s ease, opacity 0.15s ease, background 0.15s ease;
+}
+
+#ai-input-translator-button:hover {
+  transform: scale(1.05);
+}
+
+#ai-input-translator-button[data-state="loading"] {
+  background: linear-gradient(135deg, #475569, #64748b);
+}
+
+#ai-input-translator-button[data-state="success"] {
+  background: linear-gradient(135deg, #15803d, #22c55e);
+}
+
+#ai-input-translator-button[data-state="error"] {
+  background: linear-gradient(135deg, #b91c1c, #ef4444);
+}
+
+#ai-input-translator-toast {
+  position: absolute;
+  z-index: 2147483647;
+  max-width: 220px;
+  padding: 8px 10px;
+  border-radius: 12px;
+  background: rgba(15, 23, 42, 0.92);
+  color: #ffffff;
+  font: 500 12px/1.4 "Segoe UI", sans-serif;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.28);
+}
+
+#ai-input-translator-toast[data-kind="success"] {
+  background: rgba(21, 128, 61, 0.96);
+}
+
+#ai-input-translator-toast[data-kind="error"] {
+  background: rgba(185, 28, 28, 0.96);
+}
+
+#ai-input-translator-toast[data-kind="loading"] {
+  background: rgba(51, 65, 85, 0.96);
+}
